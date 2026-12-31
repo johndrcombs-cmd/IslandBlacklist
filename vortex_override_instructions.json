@@ -1,0 +1,46 @@
+[
+  {
+    "type": "copy",
+    "source": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandBlacklist\\enabled.txt",
+    "destination": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandBlacklist\\enabled.txt"
+  },
+  {
+    "type": "copy",
+    "source": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandBlacklist\\Scripts\\core.lua",
+    "destination": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandBlacklist\\Scripts\\core.lua"
+  },
+  {
+    "type": "copy",
+    "source": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandBlacklist\\Scripts\\storage.lua",
+    "destination": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandBlacklist\\Scripts\\storage.lua"
+  },
+  {
+    "type": "copy",
+    "source": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandBlacklist\\Scripts\\keys.lua",
+    "destination": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandBlacklist\\Scripts\\keys.lua"
+  },
+  {
+    "type": "copy",
+    "source": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandBlacklist\\Scripts\\loot.lua",
+    "destination": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandBlacklist\\Scripts\\loot.lua"
+  },
+  {
+    "type": "copy",
+    "source": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandBlacklist\\Scripts\\menu.lua",
+    "destination": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandBlacklist\\Scripts\\menu.lua"
+  },
+  {
+    "type": "copy",
+    "source": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandBlacklist\\Scripts\\runtime.lua",
+    "destination": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandBlacklist\\Scripts\\runtime.lua"
+  },
+  {
+    "type": "copy",
+    "source": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandBlacklist\\Scripts\\main.lua",
+    "destination": "CrabChampions\\Binaries\\Win64\\ue4ss\\Mods\\IslandBlacklist\\Scripts\\main.lua"
+  },
+  {
+    "type": "setmodtype",
+    "value": "dinput"
+  }
+]
